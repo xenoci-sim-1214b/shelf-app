@@ -1,9 +1,0 @@
-name: together
-on: workflow_dispatch
-permissions: {}
-jobs:
-  together:
-    runs-on: xenobox-macos-latest
-    timeout-minutes: 5
-    steps:
-      - run: date -u +%FT%TZ; hostname; sleep 30
